@@ -22,12 +22,16 @@ installation is required to run the supplied binaries.
 - Morningside Seatbelt 0.0.4
 - Turtle 0.0.1
 
+## Installation
+
+    brew install newssourcecrawler/tap/morningside
+
 ## Quickstart
 
-Open Terminal in the downloaded distribution directory.
+Open Terminal and run:
 
-    ms="$PWD/bin/morningside_seatbelt"
-    turtle="$PWD/bin/turtle"
+    ms="$(command -v morningside)"
+    turtle="$(command -v morningside-turtle)"
     scratch=$(/usr/bin/mktemp -d /private/tmp/ms-work.XXXXXX)
     world="$scratch/world"
     "$turtle" init --dir "$world"
