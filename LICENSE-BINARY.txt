@@ -1,0 +1,27 @@
+Morningside macOS Free - Binary License
+
+Copyright (c) 2026 NSC Labs.
+
+Morningside is available free of charge for personal
+and commercial use.
+
+Users may download, install, run and make backup copies
+of the distributed Morningside executable.
+
+The published Morningside source code is licensed under MIT.
+
+COPR and its embedded proprietary components remain
+proprietary. Permission to use these components is granted
+solely as part of the distributed Morningside executable.
+
+No separate license to COPR is granted. Redistribution
+of its proprietary compiled components requires prior
+permission from NSC Labs, except where applicable law
+provides otherwise.
+
+Turtle and third-party components retain their respective
+licenses. Nothing in this license restricts rights granted
+under those licenses.
+
+The proprietary components are provided as is, without
+warranty, to the extent permitted by applicable law.

@@ -1,0 +1,14 @@
+(version 1)
+(deny default)
+
+(allow process-exec (literal (param "WORKER")))
+(allow file-read* file-map-executable
+    (literal (param "WORKER"))
+    (subpath "/usr/lib")
+    (subpath "/System/Library"))
+(allow file-read-data (literal "/"))
+(allow sysctl-read
+    (sysctl-name "security.mac.lockdown_mode_state")
+    (sysctl-name "kern.bootargs")
+    (sysctl-name "hw.pagesize_compat"))
+(allow file-read* (subpath (param "ASSIGNED")))
