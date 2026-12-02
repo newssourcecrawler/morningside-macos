@@ -51,6 +51,10 @@ After retaining, enter quit and retrieve the record:
 
 ## Limitations
 
+This preview is ad hoc signed and is not notarized by Apple.
+Compatibility with macOS security checks on other Macs
+has not yet been verified.
+
 Use trusted tools only.
 
 Worker output must be nonempty UTF-8 without NUL bytes
